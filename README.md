@@ -4,11 +4,11 @@
 
 ## 👨‍💻 Sobre Mim
 
-[cite_start]Estudante de Análise e Desenvolvimento de Sistemas [cite: 9] [cite_start]e apaixonado por tecnologia, com um foco direcionado para a área de **Análise de Dados e Business Intelligence**[cite: 7]. [cite_start]Tenho uma base sólida em Python e SQL [cite: 5][cite_start], e meu objetivo é utilizar minhas habilidades analíticas para transformar dados em insights e soluções inteligentes.
+Estudante de Análise e Desenvolvimento de Sistemas e apaixonado por tecnologia, com um foco direcionado para a área de **Análise de Dados e Business Intelligence**[cite: 7]. [cite_start]Tenho uma base sólida em Python e SQL e meu objetivo é utilizar minhas habilidades analíticas para transformar dados em insights e soluções inteligentes.
 
-- [cite_start]🎓 Cursando: **Tecnólogo em Análise e Desenvolvimento de Sistemas** na Fatec Ribeirão Preto (2022-2026).
-- [cite_start]🎯 Buscando: Oportunidades na área de Análise de Dados para aplicar e expandir meus conhecimentos.
-- [cite_start]💡 Destaques: Raciocínio analítico, comunicação eficaz e aprendizado contínuo de novas tecnologias.
+- 🎓 Cursando: **Tecnólogo em Análise e Desenvolvimento de Sistemas** na Fatec Ribeirão Preto (2022-2026).
+- 🎯 Buscando: Oportunidades na área de Análise de Dados para aplicar e expandir meus conhecimentos.
+- 💡 Destaques: Raciocínio analítico, comunicação eficaz e aprendizado contínuo de novas tecnologias.
 
 <br>
 
@@ -28,9 +28,9 @@
 
 ## 📈 Projetos em Destaque
 
-- **[RPG em Terminal (C++)](https-seu-link-para-o-repo-aqui)**
-  - [cite_start]Projeto focado em Programação Orientada a Objetos e princípios de Clean Code.
-  - [cite_start]Implementa um sistema de combate com rolagem de dados e criação modular de personagens.
+- **[RPG em Terminal (C++)](https://github.com/jMoobiis/rpg-terminal-cpp)**
+  - Projeto focado em Programação Orientada a Objetos e princípios de Clean Code.
+  - Implementa um sistema de combate com rolagem de dados e criação modular de personagens.
 
 <br>
 
