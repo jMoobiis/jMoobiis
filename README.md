@@ -4,7 +4,7 @@
 
 ## 👨‍💻 Sobre Mim
 
-Estudante de Análise e Desenvolvimento de Sistemas e apaixonado por tecnologia, com um foco direcionado para a área de **Análise de Dados e Business Intelligence**[cite: 7]. [cite_start]Tenho uma base sólida em Python e SQL e meu objetivo é utilizar minhas habilidades analíticas para transformar dados em insights e soluções inteligentes.
+Estudante de Análise e Desenvolvimento de Sistemas e apaixonado por tecnologia, com um foco direcionado para a área de **Análise de Dados e Business Intelligence**. Tenho uma base sólida em Python e SQL e meu objetivo é utilizar minhas habilidades analíticas para transformar dados em insights e soluções inteligentes.
 
 - 🎓 Cursando: **Tecnólogo em Análise e Desenvolvimento de Sistemas** na Fatec Ribeirão Preto (2022-2026).
 - 🎯 Buscando: Oportunidades na área de Análise de Dados para aplicar e expandir meus conhecimentos.
