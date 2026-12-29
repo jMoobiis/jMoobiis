@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Análise de Dados • Business Intelligence • Ciência de Dados</b><br>
-  Ribeirão Preto – SP, Brasil · aberto a vagas remotas
+  Ribeirão Preto – SP, Brasil 
 </p>
 
 <p align="center">
